@@ -24,18 +24,18 @@ The pot belongs to the treatment, not to an animal. When it fills, it pays for t
 
 The PetFinder.my Adoption Prediction data has 14,993 listings.
 
-- 49.3% are marked as missing a vaccination, a deworming or both. The form already says so, and we use no model for it.
+- 49.3% are marked as missing a vaccination, a deworming or both. I use the form directly for these needs.
 - 6.8% mention an illness or injury in the text. **78% of those are marked "Healthy" on the form.**
 
 Those mentions are the hard part. "Has flu" and "had flu, now fine" share the same keyword, and only one of them needs money today.
 
 ## The model
 
-**Labels first.** We took 300 passages, one per rescuer, and labelled each: does this animal still need care now? The labels and the rule for choosing the cutoff were committed before any model scored them. 280 were clear and 50 of those were in need.
+**Labels first.** I used Claude to label 300 passages, one per rescuer, for signs that an animal still needed care. The labels and the rule for choosing the cutoff were committed before any model scored them. 280 were clear and 50 of those were in need.
 
-**A teacher.** Qwen3-4B, an open model, answered yes or no on a laptop. It ranks well, but we wanted a page with no GPU and no paid API.
+**A teacher.** Qwen3-4B, an open model, answered yes or no on a laptop. It ranks well, but I wanted a page with no GPU and no paid API.
 
-**A student.** The teacher scored 1,111 other listings. A ridge regression on words and word pairs learned from those scores. It has 5,318 terms, occupies 134,072 bytes and takes about 0.02 ms per listing on our laptop. No rescuer from the labelled passages was in its training set.
+**A student.** The teacher scored 1,111 other listings. A ridge regression on words and word pairs learned from those scores. It has 5,318 terms, occupies 134,072 bytes and takes about 0.02 ms per listing on my laptop. No rescuer from the labelled passages was in its training set.
 
 | Reader, same 280 passages | Average precision [95% interval] | Questions to find 80% of animals in need |
 |---|---|---|
@@ -64,9 +64,9 @@ The notebook runs end to end on Kaggle and fails if the model it trains differs 
 | Raised if 7% add RM 5 | RM 92 | RM 920 |
 | Raised if 1% pay for a whole second treatment | RM 85 | RM 850 |
 
-The 10,000-user estimates are rounded to the nearest RM 10. The US$ 5 is Cloudflare's minimum plan, at 20 calls per user a month. It leaves out storage and Durable Object running time, which we have not measured. Amounts raised are after a 1.5% e-wallet fee.
+The 10,000-user estimates are rounded to the nearest RM 10. The US$ 5 is Cloudflare's minimum plan, at 20 calls per user a month. It leaves out storage and Durable Object running time, which I have not measured. Amounts raised are after a 1.5% e-wallet fee.
 
-- **How often owners pay.** We use 2.2 dewormings a year, from [a survey of 5,001 owners in five European countries](https://doi.org/10.1186/s13071-018-3149-1), plus one vaccination a year, which is our assumption.
+- **How often owners pay.** I use 2.2 dewormings a year, from [a survey of 5,001 owners in five European countries](https://doi.org/10.1186/s13071-018-3149-1), plus one vaccination a year, which is my assumption.
 - **How many say yes.** eBay customers asked for US$ 1 at checkout gave 7% to 22% of the time (Horn and Karlan 2018, as cited by [Sudbury and Vossler](https://volweb.utk.edu/~cvossler/files/Checkout%20Charity%20Manuscript%20(accepted).pdf)). RM 5 is a similar amount. The 1% rows are assumptions.
 
 At 1,000 users the total is small: RM 92 is about one and a half jabs, and at 1% the RM 5 gifts alone do not cover hosting. They do from 1.6% of payments. The cost stays almost flat as users grow, so this belongs inside a site that already has the audience. These figures assume that every active user owns a pet and opens the page when they pay. No Malaysian owner has been asked yet.
@@ -93,6 +93,6 @@ Between equal matches, the need confirmed last is shown first. Three abuses are 
 - The listings come from an old competition dataset. Today's may read differently.
 - Listings are Malaysian and results were not split by language.
 
-## What we would do next
+## What I would do next
 
 Ask owners at one clinic which offer they would take, RM 5 or a whole treatment. Then run the 4B model once per new listing in a nightly batch, because the table shows how much a better reader would save.
