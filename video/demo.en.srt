@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:02,450
+Tofu needs her first vaccine.
+
+2
+00:00:02,490 --> 00:00:04,767
+Her rescuer is still saving up.
+
+3
+00:00:04,807 --> 00:00:08,174
+I just paid RM 60 for my cat's shot.
+
+4
+00:00:08,214 --> 00:00:11,334
+I can cover hers for the same price.
+
+5
+00:00:11,374 --> 00:00:13,708
+That creates a voucher for the clinic.
+
+6
+00:00:13,748 --> 00:00:16,257
+No real money changes hands.
+
+7
+00:00:16,297 --> 00:00:18,596
+What if I can only spare five?
+
+8
+00:00:18,636 --> 00:00:21,342
+Five brings the pot to fifty-five.
+
+9
+00:00:21,382 --> 00:00:24,444
+One more gift like that covers a shot.
+
+10
+00:00:24,484 --> 00:00:26,957
+Now I'll add a kitten called Luna.
+
+11
+00:00:26,997 --> 00:00:29,134
+She's sick and needs a follow-up.
+
+12
+00:00:29,174 --> 00:00:33,176
+I paste the adoption listing she
+already has.
+
+13
+00:00:33,216 --> 00:00:38,093
+A small word model estimates a 60%
+chance she still needs care.
+
+14
+00:00:38,133 --> 00:00:40,444
+That puts her first in the queue.
+
+15
+00:00:40,484 --> 00:00:44,242
+Only the rescuer can confirm what she
+needs.
+
+16
+00:00:44,282 --> 00:00:47,448
+Back as an owner, I pick a vet visit.
+
+17
+00:00:47,488 --> 00:00:51,007
+There's Luna, with the exact words I
+pasted.
+
+18
+00:00:51,047 --> 00:00:53,272
+I'll cover her visit.
+
+19
+00:00:53,312 --> 00:00:55,740
+The clinic can see both vouchers.
+
+20
+00:00:55,780 --> 00:00:59,108
+After treating Luna, I enter her code.
+
+21
+00:00:59,148 --> 00:01:02,353
+The clinic gets RM 60 in this
+simulation.
+
+22
+00:01:02,393 --> 00:01:05,176
+What if I submit that code again?
+
+23
+00:01:05,216 --> 00:01:08,370
+The server refuses a second payout.
+
+24
+00:01:08,410 --> 00:01:10,710
+Why rank the questions at all?
+
+25
+00:01:10,750 --> 00:01:15,708
+I tested the order on 280 passages
+labeled by a language model.
+
+26
+00:01:15,748 --> 00:01:20,787
+To find four in five cases, keywords
+needed 146 questions.
+
+27
+00:01:20,827 --> 00:01:23,545
+The live model needed 101.
+
+28
+00:01:23,585 --> 00:01:27,224
+That lead is uncertain. Both methods
+miss cases.
+
+29
+00:01:27,264 --> 00:01:30,062
+That's why every rescuer gets a
+question.
+
+30
+00:01:30,102 --> 00:01:33,238
+How much could 1,000 pet owners raise
+each month?
+
+31
+00:01:33,278 --> 00:01:36,843
+Suppose 7% of payments add RM 5.
+
+32
+00:01:36,883 --> 00:01:39,856
+That's about RM 92 after fees.
+
+33
+00:01:39,896 --> 00:01:42,962
+Basic hosting would cost about RM 21.
+
+34
+00:01:43,002 --> 00:01:46,009
+I haven't tested this with actual
+donors yet.
+
+35
+00:01:46,049 --> 00:01:49,730
+Try your own listing. No sign-up
+needed.

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plus One Jab: your pet's jab, and one more</title>
+<meta name="description" content="On the day you pay for your own pet's jab, pay for one more. The money goes to a clinic as a voucher for one rescued animal.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <strong class="brand">Plus One Jab</strong>
+  <nav aria-label="Who are you?">
+    <a href="#owner">Owner</a><a href="#rescuer">Rescuer</a><a href="#clinic">Clinic</a>
+  </nav>
+</header>
+<p class="notice">Demo. The stories, clinic and payments are invented. No money moves.</p>
+<main>
+  <p id="problem" role="alert" hidden></p>
+
+  <section id="owner">
+    <h1>Your pet's jab today. One more for a rescue.</h1>
+    <div class="booklet">
+      <form class="page" id="own">
+        <h2>Your pet</h2>
+        <fieldset><legend>Who came to the vet?</legend>
+          <label><input type="radio" name="species" value="cat" checked> Cat</label>
+          <label><input type="radio" name="species" value="dog"> Dog</label>
+        </fieldset>
+        <fieldset><legend>What did you pay for?</legend>
+          <label><input type="radio" name="step" value="vaccination" checked> Vaccination</label>
+          <label><input type="radio" name="step" value="deworming"> Deworming</label>
+          <label><input type="radio" name="step" value="visit"> Vet visit</label>
+        </fieldset>
+        <label class="field">How much was it? (RM)
+          <input name="amount" inputmode="numeric" pattern="[0-9]+" value="60" maxlength="3" required></label>
+        <div class="sticker mine" aria-hidden="true"></div>
+      </form>
+      <div class="page" id="plusone" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="rescuer" hidden>
+    <h1>Paste the listing. Answer one question.</h1>
+    <div class="columns">
+      <form id="listing">
+        <label class="field">Animal's name <input name="name" maxlength="40" required></label>
+        <fieldset><legend>Species</legend>
+          <label><input type="radio" name="species" value="cat" checked> Cat</label>
+          <label><input type="radio" name="species" value="dog"> Dog</label>
+        </fieldset>
+        <label class="field">Listing text
+          <textarea name="listing" rows="7" minlength="20" maxlength="3000" required placeholder="She has flu and is on medicine this week…"></textarea></label>
+        <fieldset><legend>Already done</legend>
+          <label><input type="checkbox" name="vaccinated"> Vaccinated</label>
+          <label><input type="checkbox" name="dewormed"> Dewormed</label>
+        </fieldset>
+        <button>Read the listing</button>
+      </form>
+      <div><h2>Waiting for your answer</h2><ul id="ask"></ul><h2>Answered</h2><ul id="answered"></ul></div>
+    </div>
+  </section>
+
+  <section id="clinic" hidden>
+    <h1>Treat the animal, then use the voucher.</h1>
+    <div class="columns">
+      <form id="redeem">
+        <label class="field">Voucher code <input name="code" maxlength="12" autocomplete="off" autocapitalize="characters" required></label>
+        <button>Mark as done</button>
+        <p id="done" role="status"></p>
+      </form>
+      <div><h2>Vouchers in this demo</h2><ul id="vouchers"></ul></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Photos: PetFinder.my Adoption Prediction dataset, on Kaggle. The animals in them are real and have nothing to do with these stories.</p>
+  <p>A small word model reads each listing on the server, with no paid AI service. It is often wrong, so the rescuer answers before any owner sees the animal.</p>
+  <button id="reset" class="link">Start the demo again</button>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
